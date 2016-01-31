@@ -1,0 +1,34 @@
+# Project Goals
+* Enjoy ourselves.  We're not getting paid to do this, so if it isn't fun then why bother?
+* Learn a lot.
+* Make something we (and hopefully others) would want to use.  It should be easy enough to use that someone who is not technically savvy would still enjoy using it.
+* Write our own code - **not** what any boss or company dictates we write!
+* Choose our own tools and technologies to leverage - **not** those approved by some company's legal team or monetization strategy!
+
+# Code Style
+I don't know if anyone has any particular preferences, but let's at least agree on consistency.  A bunch of mixed up styles is abhorrent to the eyes, as I've discovered from personal experience.
+
+# License
+I was thinking we'd go all GPLv3 unless someone has a good reason to do otherwise.
+
+# Tools
+Here's a dump of stuff I think would be fun to use in the course of this project (should the need for any of these arise):
+* C++14 for the server.  Would be good to get compilation with zero warnings.  Should probably compile with -Wall -Wextra and -Werror.  Also would be good to make sure the code compiles with both GCC and Clang, and probably Visual Studio (VS2015 Community Edition is free).
+* [ZeroMQ](http://zeromq.org)
+* [Ninja](https://ninja-build.org)
+* [Boost](http://www.boost.org)
+* [Intel TBB](https://www.threadingbuildingblocks.org)
+* [Cap'n Proto](https://github.com/sandstorm-io/capnproto)
+* [spdlog](https://github.com/gabime/spdlog) (there are many good choices for logging though)
+* [cxx-prettyprint](https://github.com/louisdx/cxx-prettyprint)
+* [Coverity Scan](http://www.coverity.com/products/coverity-scan) (free for open source)
+* [Travis CI](https://travis-ci.org) (integrates nicely with Github)
+* [Codecov](https://codecov.io) (free for open source)
+* [coveralls.io](https://coveralls.io) (free for open source)
+* [Read the Docs](https://readthedocs.org)
+
+# Features
+Let's make another page to plan features.  I think for v1.0 we should aim for something relatively easy to achieve.
+
+# Implementation Details
+Let's make another page for this too.  I think a RESTful interface to the server is a cool idea.  Probably one in which JSON is exchanged.  TBD.
