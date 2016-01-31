@@ -20,6 +20,7 @@ Here's a dump of stuff I think would be fun to use in the course of this project
 * [Intel TBB](https://www.threadingbuildingblocks.org)
 * [Cap'n Proto](https://github.com/sandstorm-io/capnproto)
 * [spdlog](https://github.com/gabime/spdlog) (there are many good choices for logging though)
+* [json for modern c++](https://github.com/nlohmann/json)
 * [cxx-prettyprint](https://github.com/louisdx/cxx-prettyprint)
 * [Coverity Scan](http://www.coverity.com/products/coverity-scan) (free for open source)
 * [Travis CI](https://travis-ci.org) (integrates nicely with Github)
