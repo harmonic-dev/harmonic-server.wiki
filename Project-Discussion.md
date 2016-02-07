@@ -43,6 +43,7 @@ Here's a dump of stuff I think would be fun to use in the course of this project
 * [Codecov](https://codecov.io) (free for open source)
 * [coveralls.io](https://coveralls.io) (free for open source)
 * [Read the Docs](https://readthedocs.org)
+* [Taiga](https://tree.taiga.io/discover)
 
 # Features
 Let's make another page to plan features.  I think for v1.0 we should aim for something relatively easy to achieve.
